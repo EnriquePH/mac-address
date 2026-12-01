@@ -18,7 +18,7 @@ test_that("lookup_vendor uses the longest matching prefix", {
   )
 })
 
-test_that("lookup_vendor accepts lower case prefixes and checks the registry", {
+test_that("lookup_vendor takes lower case prefixes, checks the registry", {
   reg <- data.frame(assignment = "1c4c7e", organization = "Large Co")
   expect_equal(lookup_vendor("1C:4C:7E:30:D8:13", reg), "Large Co")
   expect_equal(lookup_vendor(character(), reg), character())

@@ -1,5 +1,9 @@
 # MAC.address (development version)
 
+* The README shows five badges (CRAN, R-CMD-check, R version, licence,
+  documentation). The code keeps to 79 characters per line (`.lintr`), and
+  the package help page lists every feature and the website.
+
 # MAC.address 0.1.0
 
 * `get_MAC()` now works on Linux, macOS and Windows and returns a named vector

@@ -1,13 +1,11 @@
 # MAC.address
 
 <!-- badges: start -->
-[![CRAN status](https://www.r-pkg.org/badges/version/MAC.address)](https://CRAN.R-project.org/package=MAC.address)
+[![CRAN](https://www.r-pkg.org/badges/version/MAC.address)](https://CRAN.R-project.org/package=MAC.address)
 [![R-CMD-check](https://github.com/EnriquePH/mac-address/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/EnriquePH/mac-address/actions/workflows/R-CMD-check.yaml)
-[![pkgdown](https://github.com/EnriquePH/mac-address/actions/workflows/pkgdown.yaml/badge.svg)](https://enriqueph.github.io/mac-address/)
-[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
-[![R >= 4.0.0](https://img.shields.io/badge/R-%E2%89%A5%204.0.0-276DC3.svg)](https://cran.r-project.org/)
-[![Dependencies: base R only](https://img.shields.io/badge/dependencies-base%20R%20only-brightgreen.svg)](https://github.com/EnriquePH/mac-address/blob/main/DESCRIPTION)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/EnriquePH/mac-address/blob/main/LICENSE.md)
+[![R](https://img.shields.io/badge/R-%E2%89%A5%204.0.0-blue)](https://cran.r-project.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/EnriquePH/mac-address/blob/main/LICENSE.md)
+[![Documentation](https://img.shields.io/badge/docs-pkgdown-blue)](https://enriqueph.github.io/mac-address/)
 <!-- badges: end -->
 
 R tools to work with MAC (Media Access Control) addresses:

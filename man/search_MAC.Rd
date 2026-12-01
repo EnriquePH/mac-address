@@ -32,8 +32,9 @@ A character vector with the MAC addresses found (possibly empty).
 \description{
 Extracts every MAC-48 address found in \code{txt}. Supports the usual notations:
 colon (\verb{1C:4C:7E:30:D8:13}), hyphen (\verb{1C-4C-7E-30-D8-13}) and Cisco dotted
-(\verb{1C4C.7E30.D813}). The separator must be the same inside each address, and
-longer hexadecimal sequences (e.g. EUI-64 or IPv6) are not partially matched.
+(\verb{1C4C.7E30.D813}). The separator must be the same inside each address,
+and longer hexadecimal sequences (e.g. EUI-64 or IPv6) are not partially
+matched.
 }
 \examples{
 sample_txt <- "MAC addresses 1C:4C:7E:30:d8:13 and 00-1A-2B-3C-4D-5E"

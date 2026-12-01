@@ -34,7 +34,9 @@ get_oui_registry <- function(registry = c("MA-L", "MA-M", "MA-S"),
                              refresh = FALSE,
                              cache_dir = NULL) {
   registry <- match.arg(registry, several.ok = TRUE)
-  if (is.null(cache_dir)) cache_dir <- tools::R_user_dir("MAC.address", "cache")
+  if (is.null(cache_dir)) {
+    cache_dir <- tools::R_user_dir("MAC.address", "cache")
+  }
   dir.create(cache_dir, recursive = TRUE, showWarnings = FALSE)
 
   tables <- lapply(registry, function(r) {
@@ -97,8 +99,9 @@ oui_urls <- list(
 #' Looks up the organization that owns each MAC address block, using the
 #' longest matching prefix (MA-S, then MA-M, then MA-L).
 #'
-#' Locally administered addresses (see [is_local_MAC()]), such as randomized
-#' Wi-Fi addresses, are not part of the IEEE registries and usually return `NA`.
+#' Locally administered addresses (see [is_local_MAC()]), such as
+#' randomized Wi-Fi addresses, are not part of the IEEE registries and
+#' usually return `NA`.
 #'
 #' @param mac A character vector of MAC addresses in any supported notation.
 #' @param registry A data frame as returned by [get_oui_registry()], with at

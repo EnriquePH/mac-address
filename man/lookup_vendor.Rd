@@ -20,8 +20,9 @@ Looks up the organization that owns each MAC address block, using the
 longest matching prefix (MA-S, then MA-M, then MA-L).
 }
 \details{
-Locally administered addresses (see \code{\link[=is_local_MAC]{is_local_MAC()}}), such as randomized
-Wi-Fi addresses, are not part of the IEEE registries and usually return \code{NA}.
+Locally administered addresses (see \code{\link[=is_local_MAC]{is_local_MAC()}}), such as
+randomized Wi-Fi addresses, are not part of the IEEE registries and
+usually return \code{NA}.
 }
 \examples{
 # A small registry, to run without internet access

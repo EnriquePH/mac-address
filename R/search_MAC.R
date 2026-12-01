@@ -3,8 +3,9 @@
 #'
 #' Extracts every MAC-48 address found in `txt`. Supports the usual notations:
 #' colon (`1C:4C:7E:30:D8:13`), hyphen (`1C-4C-7E-30-D8-13`) and Cisco dotted
-#' (`1C4C.7E30.D813`). The separator must be the same inside each address, and
-#' longer hexadecimal sequences (e.g. EUI-64 or IPv6) are not partially matched.
+#' (`1C4C.7E30.D813`). The separator must be the same inside each address,
+#' and longer hexadecimal sequences (e.g. EUI-64 or IPv6) are not partially
+#' matched.
 #'
 #' @param txt A character vector with the text to search.
 #' @param sep A character vector with the allowed single-character separators.
@@ -94,7 +95,9 @@ mac_pattern <- function(sep = c(":", "-"), dotted = TRUE) {
                             hex, sep_class)
   }
   if (dotted) {
-    alternatives <- c(alternatives, sprintf("%1$s{4}\\.%1$s{4}\\.%1$s{4}", hex))
+    alternatives <- c(
+      alternatives, sprintf("%1$s{4}\\.%1$s{4}\\.%1$s{4}", hex)
+    )
   }
   sprintf("(?<!%1$s)(?<!%1$s[:.-])(?:%2$s)(?!%1$s|[:.-]%1$s)",
           hex, paste(alternatives, collapse = "|"))

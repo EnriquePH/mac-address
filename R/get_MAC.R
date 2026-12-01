@@ -19,7 +19,8 @@ get_MAC <- function(include_null = FALSE) {
   macs <- switch(
     get_os(),
     Windows = mac_windows(),
-    Linux   = if (dir.exists("/sys/class/net")) mac_linux() else mac_ifconfig(),
+    Linux   = if (dir.exists("/sys/class/net")) mac_linux() else
+      mac_ifconfig(),
     mac_ifconfig()
   )
 
@@ -112,6 +113,8 @@ run_command <- function(command, args = character()) {
 parse_getmac <- function(lines) {
   lines <- lines[nzchar(trimws(lines))]
   if (length(lines) == 0) return(character())
-  tab <- utils::read.csv(text = lines, header = FALSE, stringsAsFactors = FALSE)
+  tab <- utils::read.csv(
+    text = lines, header = FALSE, stringsAsFactors = FALSE
+  )
   stats::setNames(tab[[3]], tab[[1]])
 }
