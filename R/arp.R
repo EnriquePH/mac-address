@@ -1,3 +1,4 @@
+# (c) MAC-ADDRESS 2026
 #' Get the ARP table of this device
 #'
 #' Lists the IPv4 neighbors (other devices in the local network) that this

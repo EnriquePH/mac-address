@@ -1,3 +1,4 @@
+# (c) MAC-ADDRESS 2026
 #' Get the MAC addresses of this device
 #'
 #' Lists the hardware (MAC) address of each network interface of the local

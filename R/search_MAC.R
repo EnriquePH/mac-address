@@ -1,3 +1,4 @@
+# (c) MAC-ADDRESS 2026
 #' Search MAC addresses in a text
 #'
 #' Extracts every MAC-48 address found in `txt`. Supports the usual notations:

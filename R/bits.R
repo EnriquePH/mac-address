@@ -1,3 +1,4 @@
+# (c) MAC-ADDRESS 2026
 #' Check whether MAC addresses are locally administered
 #'
 #' Locally administered addresses (e.g. randomized addresses used by phones

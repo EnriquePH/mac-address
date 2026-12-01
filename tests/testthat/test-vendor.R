@@ -1,3 +1,4 @@
+# (c) MAC-ADDRESS 2026
 fake_registry <- data.frame(
   registry = c("MA-L", "MA-L", "MA-M", "MA-S"),
   assignment = c("00000C", "1C4C7E", "1C4C7E3", "1C4C7E30D"),

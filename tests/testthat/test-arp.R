@@ -1,3 +1,4 @@
+# (c) MAC-ADDRESS 2026
 test_that("get_arp_table returns a data frame of neighbors", {
   arp <- get_arp_table()
   expect_s3_class(arp, "data.frame")

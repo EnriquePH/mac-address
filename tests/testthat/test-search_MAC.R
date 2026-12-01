@@ -1,3 +1,4 @@
+# (c) MAC-ADDRESS 2026
 test_that("search_MAC finds colon, hyphen and dotted notations", {
   txt <- "a 1C:4C:7E:30:d8:13 b 00-1a-2b-3c-4d-5e c 001a.2b3c.4d5f"
   expect_equal(

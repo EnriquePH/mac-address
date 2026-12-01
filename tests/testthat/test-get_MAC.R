@@ -1,3 +1,4 @@
+# (c) MAC-ADDRESS 2026
 test_that("get_MAC returns normalized addresses named by interface", {
   macs <- get_MAC()
   expect_type(macs, "character")

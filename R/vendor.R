@@ -1,3 +1,4 @@
+# (c) MAC-ADDRESS 2026
 #' Download the IEEE OUI registry
 #'
 #' Downloads the public IEEE registries of MAC address blocks and combines them
