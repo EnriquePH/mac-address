@@ -1,4 +1,5 @@
-# (c) MAC-ADDRESS 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Enrique Pérez Herrero
 test_that("get_MAC returns normalized addresses named by interface", {
   macs <- get_MAC()
   expect_type(macs, "character")

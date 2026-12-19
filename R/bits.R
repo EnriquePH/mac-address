@@ -1,4 +1,5 @@
-# (c) MAC-ADDRESS 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Enrique Pérez Herrero
 #' Check whether MAC addresses are locally administered
 #'
 #' Locally administered addresses (e.g. randomized addresses used by phones

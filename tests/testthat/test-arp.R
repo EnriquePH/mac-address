@@ -1,4 +1,5 @@
-# (c) MAC-ADDRESS 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Enrique Pérez Herrero
 test_that("get_arp_table returns a data frame of neighbors", {
   arp <- get_arp_table()
   expect_s3_class(arp, "data.frame")

@@ -3,6 +3,9 @@
 * The README shows five badges (CRAN, R-CMD-check, R version, licence,
   documentation). The code keeps to 79 characters per line (`.lintr`), and
   the package help page lists every feature and the website.
+* The sources follow REUSE 3.3: SPDX headers with the holder of `LICENSE`
+  (the old `(c) MAC-ADDRESS` lines named the wrong holder), `LICENSES/` and
+  `REUSE.toml`; CI runs `reuse lint`.
 
 # MAC.address 0.1.0
 

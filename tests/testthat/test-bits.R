@@ -1,4 +1,5 @@
-# (c) MAC-ADDRESS 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Enrique Pérez Herrero
 test_that("is_local_MAC checks the locally administered bit", {
   expect_equal(
     is_local_MAC(c("02:00:00:00:00:01", "DA:A1:19:00:00:00",

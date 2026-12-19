@@ -1,0 +1,11 @@
+version = 1
+
+[[annotations]]
+path = [
+  ".Rbuildignore", ".gitignore", ".lintr", "DESCRIPTION", "LICENSE",
+  "NAMESPACE", "MAC.address.Rproj", "_pkgdown.yml", "inst/WORDLIST",
+  "man/**", "**.md",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2017 Enrique Pérez Herrero"
+SPDX-License-Identifier = "MIT"

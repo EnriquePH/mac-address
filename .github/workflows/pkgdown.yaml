@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Enrique Pérez Herrero
 # Builds the pkgdown site and publishes it with GitHub Pages
 on:
   push:

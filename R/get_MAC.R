@@ -1,4 +1,5 @@
-# (c) MAC-ADDRESS 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Enrique Pérez Herrero
 #' Get the MAC addresses of this device
 #'
 #' Lists the hardware (MAC) address of each network interface of the local

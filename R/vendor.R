@@ -1,4 +1,5 @@
-# (c) MAC-ADDRESS 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Enrique Pérez Herrero
 #' Download the IEEE OUI registry
 #'
 #' Downloads the public IEEE registries of MAC address blocks and combines them

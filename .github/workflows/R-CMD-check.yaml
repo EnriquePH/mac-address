@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Enrique Pérez Herrero
 # Workflow derived from https://github.com/r-lib/actions/tree/v2/examples
 on:
   push:
@@ -30,6 +32,10 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+
+      - name: REUSE compliance
+        if: runner.os == 'Linux' && matrix.config.r == 'release'
+        run: pipx run reuse lint
 
       - uses: r-lib/actions/setup-pandoc@v2
 

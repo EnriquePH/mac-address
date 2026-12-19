@@ -1,4 +1,5 @@
-# (c) MAC-ADDRESS 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Enrique Pérez Herrero
 #' Get the ARP table of this device
 #'
 #' Lists the IPv4 neighbors (other devices in the local network) that this
