@@ -11,3 +11,5 @@
 ^pkgdown$
 ^REUSE\.toml$
 ^LICENSES$
+^PROYECTO\.md$
+^TODO\.md$
