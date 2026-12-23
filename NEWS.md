@@ -1,5 +1,6 @@
 # MAC.address (development version)
 
+* CI runs `lintr` with the settings of `.lintr`.
 * The README shows five badges (CRAN, R-CMD-check, R version, licence,
   documentation). The code keeps to 79 characters per line (`.lintr`), and
   the package help page lists every feature and the website.
