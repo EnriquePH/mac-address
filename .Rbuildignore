@@ -13,3 +13,5 @@
 ^LICENSES$
 ^PROYECTO\.md$
 ^TODO\.md$
+^Makefile$
+^project\.mk$
